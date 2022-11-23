@@ -33,7 +33,7 @@ When you have your need to access your old Minutes, click the [Archive] button, 
 If you need to re-activate them, just remove the tick from the Completed tick box.
 
 ## Third-Party Products
-⦁	Dapper - https://github.com/DapperLib/Dapper
-⦁	FontAwesome - https://fontawesome.com/
-⦁	SQLite - https://www.sqlite.org/index.html
-⦁	Xceed Toolkit Plus for WPF - https://github.com/xceedsoftware/wpftoolkit/wiki/Xceed-Toolkit-Plus-for-WPF
+* Dapper - https://github.com/DapperLib/Dapper
+* FontAwesome - https://fontawesome.com/
+* SQLite - https://www.sqlite.org/index.html
+* Xceed Toolkit Plus for WPF - https://github.com/xceedsoftware/wpftoolkit/wiki/Xceed-Toolkit-Plus-for-WPF
