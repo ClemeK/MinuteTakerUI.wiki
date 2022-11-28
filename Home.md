@@ -1,7 +1,15 @@
 Welcome to the MinuteTakerUI wiki!
 # Minute Taker
 ## What is it?
-Minute Taker is a small app to allow you to create an Agenda for your meeting and quickly send it to those attending. Then when the meeting happens you can enter the Minutes of that meeting and again quickly send them out.
+Minute Taker is a small Windows app to allow you to create an Agenda for your meeting and quickly send it to those attending. Then when the meeting happens you can enter the Minutes of that meeting and again quickly send them out.
+## Installation
+So to install my Application Download the zip file.
+Extract the zip by selecting the zip file and right mouse click it.
+Select Extract All, select a location to Extract too and click the [Extract] button.
+## Running the Application
+Open the folder you extracted the application to
+double-click the MinuteTaker.exe file
+If you want to add to your start menu, Right-Mouse Click and select "Add to Star"
 ## Set-up
 Your initial setup will consist of deleting the test data and creating your own People and Groups. The only other thing that will be required is the filling in the Report screen (Your Name, Email, Password, and the selection of the SMTP. This information will be stored for later use. The Password is only stored for the length of the send of the emails).
 ## How it works
